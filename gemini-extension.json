@@ -1,7 +1,7 @@
 {
   "name": "plori",
-  "version": "0.1.1",
-  "description": "Create and drive plori AI agents in persistent cloud environments over MCP, including runs, human input, scheduling, connections, and workflows.",
+  "version": "0.1.2",
+  "description": "Search public X and Reddit posts, generate speech and images, render HTML scenes as videos and check Plori credits.",
   "mcpServers": {
     "plori": {
       "httpUrl": "https://api.plori.ai/mcp"

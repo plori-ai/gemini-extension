@@ -1,29 +1,27 @@
 # plori
 
-This extension connects Gemini CLI to plori (https://plori.ai). Each plori agent runs
-in its own persistent cloud environment with a durable disk, a shell, developer tools,
-and memory.
-
-The extension adds plori's remote MCP server (`https://api.plori.ai/mcp`). On first
-use the server asks you to sign in with your email in the browser (OAuth 2.1, one-time
-code, no password).
+Gemini CLI connects to Plori's remote MCP server at `https://api.plori.ai/mcp`.
+On first use, sign in through your browser with OAuth 2.1 or use a Plori API key.
 
 ## What you can do
 
-- **Agents**: `list_agents`, `get_agent`, `create_agent`, `set_agent_model`,
-  `delete_agent`
-- **Runs**: `invoke_agent`, `get_run_result`, `cancel_run`, `list_runs`
-- **Human-in-the-loop**: `list_pending_inputs`, `answer_pending_input`
-- **Scheduling**: `schedule_run` for deferred work
-- **Connections**: `list_connections`
-- **Workflows**: `list_workflows`, `get_workflow`, `get_workflow_version`,
-  `create_workflow`, `edit_workflow`, `run_workflow`,
-  `list_workflow_executions`, `get_workflow_execution`
-- **Account**: `get_credits`, `get_usage`, `get_disk`
+The server exposes 8 tools.
+
+- `get_credits` shows your prepaid balance and available credit packs.
+- `x_search` finds public X posts by topic, author or date.
+- `reddit_search` finds public Reddit posts across communities or in one subreddit.
+- `prepare_video` provides the HTML scene guide, speech rates and a private upload form.
+- `speech_generate` turns text into a WAV file with word timings for captions.
+- `render_video` renders an HTML scene as an MP4 and returns a job ID.
+- `get_media_result` checks the job status and returns links to the MP4 and contact sheet.
+- `image_generate` creates an image from a description and returns a download link and file ID.
 
 ## Notes
 
-- Creating and invoking agents spends plori credits from the signed-in account;
-  read-only tools are free. Pricing: https://plori.ai/pricing
-- A good first prompt: "List my plori agents and show my current balance."
+Balance checks, video preparation, rendering and result checks are free.
+Each search tool allows 1,000 free calls per account per UTC day.
+Plori charges your prepaid balance at cost for speech and image generation.
+
+> Show my Plori prepaid balance and available credit packs.
+
 - More for agents: https://plori.ai/agents.md and https://plori.ai/llms.txt

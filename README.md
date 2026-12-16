@@ -1,9 +1,10 @@
 # plori extension for Gemini CLI
 
-Create and drive AI agents in persistent cloud environments. This extension connects
-[Gemini CLI](https://github.com/google-gemini/gemini-cli) to
-[plori](https://plori.ai)'s remote MCP server so you can create and drive hosted
-agents with durable disk, real tools, and memory from your terminal.
+This extension connects [Gemini CLI](https://github.com/google-gemini/gemini-cli) to [Plori](https://plori.ai) over MCP.
+Search public X and Reddit posts.
+Generate speech and images.
+Render HTML scenes as MP4 videos.
+Check your prepaid balance.
 
 ## Install
 
@@ -18,14 +19,15 @@ There is nothing else to run locally: the MCP server is hosted at
 ## Try it
 
 ```
-> List my plori agents and show my current balance.
-> Create an agent called scout and ask it to summarize the top HN story.
+> Show my Plori prepaid balance and available credit packs.
+> Find recent public Reddit posts about urban gardening.
 ```
 
-The extension exposes the current 25-tool surface for agents, runs, human input,
-scheduling, connections, workflows, and account state. Creating and invoking agents
-spends your prepaid balance; read-only tools are free. Details:
-[plori.ai/pricing](https://plori.ai/pricing).
+The extension provides [8 tools](./GEMINI.md#what-you-can-do).
+Balance checks, video preparation, rendering and result checks are free.
+Each search tool allows 1,000 free calls per account per UTC day.
+Plori charges your prepaid balance at cost for speech and image generation.
+See [pricing](https://plori.ai/pricing) for details.
 
 ## Links
 
