@@ -1,6 +1,6 @@
 {
   "name": "plori",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Search public X and Reddit posts, generate speech and images, render HTML scenes as videos and check Plori credits.",
   "mcpServers": {
     "plori": {
